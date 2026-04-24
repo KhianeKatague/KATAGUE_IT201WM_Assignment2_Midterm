@@ -1,0 +1,20 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace KATAGUE_IT201WM_Assignment2_Midterm.Forms
+{
+    public partial class FocusTimer : Form
+    {
+        public FocusTimer()
+        {
+            InitializeComponent();
+        }
+    }
+}
